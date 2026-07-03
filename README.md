@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=%2F%2F%20It%20worked%20on%20my%20machine.&fontSize=40&fontAlignY=35&animation=twinkling" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=%2F%2F%20It%20works%20on%20my%20machine.&fontSize=40&fontAlignY=35&animation=twinkling" width="100%">
 </p>
 
 <h1 align="center">👋 Hi, I'm Harsh</h1>
