@@ -126,16 +126,16 @@ I build **production-oriented data pipelines that don't break silently**. My foc
 
 ---
 
-### 💼 Contract & Engagement
+### 💼 Open to Work
 
-**Actively seeking a remote EU DataOps contract (3-12 months, 40h/week).**  
+**Actively seeking a remote EU/UK DataOps or Data Engineering role — contract or full-time.**
 
-I partner with EU teams to harden data infrastructure and enforce reliability from day one.
+I build reliability into pipelines from the ground up: schema validation, idempotency, and observability baked in rather than bolted on afterward.
 
-*   🎯 **Role Focus:** DataOps Engineer / Remote Data Engineer (Contract)
-*   🕒 **Availability:** Full-time, aligned with EU business hours
-*   🧩 **Core Value:** Immediate onboarding & high test coverage
-*   🛡️ **Standards:** Resilient pipelines engineered for reliability and data compliance
+* 🎯 **Role Focus:** Data Engineer / DataOps Engineer — remote, contract or full-time
+* 🕒 **Availability:** Full-time, overlapping with CET/CEST business hours
+* 🧩 **What I bring:** Production-minded pipeline design, strong test coverage, fast onboarding
+* 🛡️ **Approach:** Fail loudly, validate early, keep systems debuggable under pressure
 
 ---
 
