@@ -79,7 +79,7 @@ I build **production-oriented data pipelines that don't break silently**. My foc
 
 ---
 
-### 🛠️ My Toolbox (Full Stack)
+### 🛠️ Working Stack
 
 #### 🟢 Core
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
