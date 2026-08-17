@@ -132,7 +132,7 @@ I build **production-oriented data pipelines that don't break silently**. My foc
 
 I build reliability into pipelines from the ground up: schema validation, idempotency, and observability baked in rather than bolted on afterward.
 
-* 🎯 **Role Focus:** Data Engineer / DataOps Engineer — remote, contract or full-time
+* 🎯 **Role Focus:** Data Engineer / DataOps Engineer — Open to remote & on-site (relocation with sponsorship), full-time or contract
 * 🕒 **Availability:** Full-time, overlapping with CET/CEST business hours
 * 🧩 **What I bring:** Production-minded pipeline design, strong test coverage, fast onboarding
 * 🛡️ **Approach:** Fail loudly, validate early, keep systems debuggable under pressure
