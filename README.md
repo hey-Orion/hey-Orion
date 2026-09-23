@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">👋 Hi, I'm Harsh</h1>
-<h3 align="center">DataOps & Data Engineering | Building Production-Oriented Data Pipelines</h3>
+<h3 align="center">Data Engineering | Building Production-Oriented Data Pipelines</h3>
 
 ---
 
@@ -30,7 +30,7 @@ I build **production-oriented data pipelines that don't break silently**. My foc
 
 ---
 
-**A production-style DataOps pipeline designed to prevent silent data corruption and stale data issues.**
+**A production-style Data Engineering pipeline designed to prevent silent data corruption and stale data issues.**
 
 #### 🛠️ Tech Stack
 
@@ -128,7 +128,7 @@ I build **production-oriented data pipelines that don't break silently**. My foc
 
 ### 💼 Open to Work
 
-**Actively seeking a remote EU/UK DataOps or Data Engineering role — contract or full-time.**
+**Actively seeking a remote EU/UK Data Engineering roles — contract or full-time.**
 
 I build reliability into pipelines from the ground up: schema validation, idempotency, and observability baked in rather than bolted on afterward.
 
