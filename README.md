@@ -46,8 +46,10 @@ I build **production-oriented data pipelines that don't break silently**. My foc
 ![YAML](https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white)
 ![Logging](https://img.shields.io/badge/Logging-4B8BBE?style=flat-square&logo=log&logoColor=white)
 
-**Database:**
+**Database & Analytics:**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
 
 **Infrastructure & Testing:**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -72,7 +74,8 @@ I build **production-oriented data pipelines that don't break silently**. My foc
 *   🔄 **Idempotent pipeline execution**
 *   🧹 **Data cleaning & transformation with Pandas**
 *   🗄️ **SQL-based storage & querying**
-*   🧪 **Automated testing with Pytest**
+*   📊 **SQL-based analytical modeling with dbt on BigQuery** (returns, volatility, trend signals)
+*   🧪 **Automated testing with Pytest & dbt tests**
 *   🐳 **Containerized execution with Docker**
 *   👷 **CI pipeline via GitHub Actions**
 *   🧱 **Orchestration with apache-Airflow**
@@ -89,8 +92,10 @@ I build **production-oriented data pipelines that don't break silently**. My foc
 ![Requests](https://img.shields.io/badge/Requests-2366C0?style=flat-square&logo=requests&logoColor=white)
 ![Python-Dotenv](https://img.shields.io/badge/Dotenv-ECD53F?style=flat-square&logo=dotenv&logoColor=black)
 
-#### 🟡 Data & Config
+#### 🟡 Data, Analytics & Config
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
 ![YAML](https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white)
 ![Logging](https://img.shields.io/badge/Logging-4B8BBE?style=flat-square&logo=log&logoColor=white)
 
@@ -128,11 +133,11 @@ I build **production-oriented data pipelines that don't break silently**. My foc
 
 ### 💼 Open to Work
 
-**Actively seeking a remote EU/UK Data Engineering roles — contract or full-time.**
+**Actively seeking remote EU/UK Data Engineering roles — contract or full-time.**
 
 I build reliability into pipelines from the ground up: schema validation, idempotency, and observability baked in rather than bolted on afterward.
 
-* 🎯 **Role Focus:** Data Engineer / DataOps Engineer — Open to remote & on-site (relocation with sponsorship), full-time or contract
+* 🎯 **Role Focus:** Data Engineer / Analytics Engineer / DataOps Engineer — open to remote & on-site (relocation with sponsorship), full-time or contract
 * 🕒 **Availability:** Full-time, overlapping with CET/CEST business hours
 * 🧩 **What I bring:** Production-minded pipeline design, strong test coverage, fast onboarding
 * 🛡️ **Approach:** Fail loudly, validate early, keep systems debuggable under pressure
