@@ -141,7 +141,6 @@ I build reliability into pipelines from the ground up: schema validation, idempo
 * 🕒 **Availability:** Full-time, available to start immediately
 * 🧩 **What I bring:** Production-minded pipeline design, strong test coverage, fast onboarding
 * 🛡️ **Approach:** Fail loudly, validate early, keep systems debuggable under pressure
-* 🔗 **Connect:** [LinkedIn](https://linkedin.com/in/admin-harsh)
 
 ---
 
